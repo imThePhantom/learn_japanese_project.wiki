@@ -1,5 +1,3 @@
-![](http://sd.keepcalm-o-matic.co.uk/i/keep-calm-and-learn-japanese-61.png)
-
 #対象
 日本語を勉強している人
 
