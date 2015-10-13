@@ -1,1 +1,1 @@
-![](http://www.zennoh-wagyu.com/images/image_footer_flower.jpg)
+![](http://ila-kobe.com/wp/wp-content/uploads/2015/09/jpt1.jpeg)
